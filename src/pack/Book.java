@@ -7,6 +7,8 @@ public class Book {
     private String author;
     private double price;
     private int year;
+    private int pages;
+   
 
     // 2. Static Attribute (shared by all objects)
     private static int bookCount = 0;
@@ -21,18 +23,19 @@ public class Book {
     }
 
     // 4. Parameterized Constructor (with validation)
-    public Book(String title, String author, double price, int year) {
+    public Book(String title, String author, double price, int year, int pages) {
         // Use setters to reuse validation logic
         setTitle(title);
         setAuthor(author);
         setPrice(price);
         setYear(year);
+        setPages(pages);
         bookCount++;
     }
 
     // 5. Copy Constructor
     public Book(Book other) {
-        this(other.title, other.author, other.price, other.year);
+        this(other.title, other.author, other.price, other.year,other.pages);
     }
 
     // 6. Getters
@@ -54,6 +57,10 @@ public class Book {
 
     public static int getBookCount() {
         return bookCount;
+    }
+    
+    public int getPages() {
+    	return pages;
     }
 
     // 7. Setters with Validation
@@ -89,12 +96,21 @@ public class Book {
         }
     }
 
+    public void setPages(int pages) {
+    	if ( pages > 0) {
+    		this.pages = pages;
+    	} else {
+    		System.out.println("Invalid pages. Must be > 0.");
+    	}
+    }
     // 8. Behavior
     public void displayInfo() {
         System.out.println("Title : " + title);
         System.out.println("Author : " + author);
         System.out.println("Price : " + price + " DA");
         System.out.println("Year : " + year);
+        System.out.println("page : " + pages);
+
         System.out.println("---------------------------");
     }
 

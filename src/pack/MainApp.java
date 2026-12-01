@@ -6,7 +6,7 @@ public class MainApp {
     public static void main(String[] args) {
 
         // A. Create book1 via the PARAMETERIZED constructor
-        Book book1 = new Book("Clean Code", "Robert C. Martin", 3200.0, 2008);
+        Book book1 = new Book("Clean Code", "Robert C. Martin" , 3200.0, 2008 ,155);
 
         // B. Create book2 via the DEFAULT constructor + setters
         Book book2 = new Book();
@@ -15,6 +15,7 @@ public class MainApp {
         book2.setAuthor("Joshua Bloch");
         book2.setPrice(4500.0);
         book2.setYear(2018);
+        book2.setPages(150);
 
         // C. Display both
         System.out.println("=== Book 1 ===");
