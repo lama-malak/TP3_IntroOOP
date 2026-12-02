@@ -52,7 +52,12 @@ public class MainApp {
 
         book4.setYear(2020);
         book4.displayInfo();
-
+        
+        
+        //call the isLongBook method          //task4
+        System.out.println("book1 long? " + book1.isLongBook());
+        System.out.println("book2 is long? " + book2.isLongBook());
+        System.out.println("book4 is long? " + book4.isLongBook());
 
         // E. Valid changes should be accepted
         book1.setPrice(2900.0);

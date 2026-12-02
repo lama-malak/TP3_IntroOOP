@@ -10,6 +10,9 @@ public class Book {
     private int pages;     //task1
    
 
+    public boolean isLongBook() {
+    	return pages > 300;
+    }                         //task4
     // 2. Static Attribute (shared by all objects)
     private static int bookCount = 0;
 
