@@ -7,7 +7,7 @@ public class MainApp {
 
         // A. Create book1 via the PARAMETERIZED constructor
         Book book1 = new Book("Clean Code", "Robert C. Martin" , 3200.0, 2008 ,155);
-
+        Book book4 = new Book("life study of malak", "lama malak", 19500.0, 2026, 6840);       //task2
         // B. Create book2 via the DEFAULT constructor + setters
         Book book2 = new Book();
 
@@ -15,7 +15,7 @@ public class MainApp {
         book2.setAuthor("Joshua Bloch");
         book2.setPrice(4500.0);
         book2.setYear(2018);
-        book2.setPages(150);
+        book2.setPages(150);         // task1
 
         // C. Display both
         System.out.println("=== Book 1 ===");
@@ -23,6 +23,9 @@ public class MainApp {
 
         System.out.println("=== Book 2 ===");
         book2.displayInfo();
+        
+        System.out.println("=== Book 4 ===");    //task2
+        book4.displayInfo();
 
         // D. Test VALIDATION -- these should be REJECTED
         System.out.println("\n---Testing validation---");
@@ -39,8 +42,8 @@ public class MainApp {
         book1.displayInfo();
 
         // F. isRecent() behavior
-        System.out.println("Is Book 1 recent? " + book1.isRecent());
-        System.out.println("Is Book 2 recent? " + book2.isRecent());
+        System.out.println("Is Book 1 recent? " + book1.isRecent() );
+        System.out.println("Is Book 2 recent? " + book2.isRecent() );
 
         // G. Copy constructor
         Book book3 = new Book(book1);

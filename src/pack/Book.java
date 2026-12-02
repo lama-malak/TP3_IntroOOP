@@ -7,7 +7,7 @@ public class Book {
     private String author;
     private double price;
     private int year;
-    private int pages;
+    private int pages;     //task1
    
 
     // 2. Static Attribute (shared by all objects)
@@ -19,17 +19,18 @@ public class Book {
         this.author = "Unknown";
         this.price = 1.0;
         this.year = 2026;
+        this.pages = 0;     //task1
         bookCount++;
     }
 
     // 4. Parameterized Constructor (with validation)
-    public Book(String title, String author, double price, int year, int pages) {
+    public Book(String title, String author, double price, int year, int pages) {      //task1   added int page
         // Use setters to reuse validation logic
         setTitle(title);
         setAuthor(author);
         setPrice(price);
         setYear(year);
-        setPages(pages);
+        setPages(pages);      //task1
         bookCount++;
     }
 
@@ -59,7 +60,7 @@ public class Book {
         return bookCount;
     }
     
-    public int getPages() {
+    public int getPages() {      // task1
     	return pages;
     }
 
@@ -96,7 +97,7 @@ public class Book {
         }
     }
 
-    public void setPages(int pages) {
+    public void setPages(int pages) {             //task1
     	if ( pages > 0) {
     		this.pages = pages;
     	} else {
@@ -109,7 +110,7 @@ public class Book {
         System.out.println("Author : " + author);
         System.out.println("Price : " + price + " DA");
         System.out.println("Year : " + year);
-        System.out.println("page : " + pages);
+        System.out.println("page : " + pages);      //task1
 
         System.out.println("---------------------------");
     }
