@@ -34,6 +34,25 @@ public class MainApp {
         book1.setYear(1200);     // Invalid year
         book1.setTitle("");      // Invalid title
         book1.setAuthor(null);   // Invalid author
+        
+        //falsa value                   /task3
+    
+        book4.setPages(0);
+        book4.displayInfo();
+
+        book4.setPages(-10);
+        book4.displayInfo();
+
+        book4.setYear(2050);
+        book4.displayInfo();
+        
+        // Valid values                 /task3
+        book4.setPages(400);
+        book4.displayInfo();
+
+        book4.setYear(2020);
+        book4.displayInfo();
+
 
         // E. Valid changes should be accepted
         book1.setPrice(2900.0);

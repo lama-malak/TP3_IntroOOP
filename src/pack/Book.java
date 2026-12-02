@@ -19,7 +19,7 @@ public class Book {
         this.author = "Unknown";
         this.price = 1.0;
         this.year = 2026;
-        this.pages = 0;     //task1
+        this.pages = 1;     //task1
         bookCount++;
     }
 
