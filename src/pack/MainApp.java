@@ -54,10 +54,6 @@ public class MainApp {
         book4.displayInfo();
         
         
-        //call the isLongBook method          //task4
-        System.out.println("book1 long? " + book1.isLongBook());
-        System.out.println("book2 is long? " + book2.isLongBook());
-        System.out.println("book4 is long? " + book4.isLongBook());
 
         // E. Valid changes should be accepted
         book1.setPrice(2900.0);
@@ -76,6 +72,14 @@ public class MainApp {
 
         System.out.println("\n=== Book 3 (copy of Book 1) ===");
         book3.displayInfo();
+        
+        
+        
+      //call the isLongBook method          //task4
+        System.out.println("book1 long? " + book1.isLongBook());
+        System.out.println("book2 is long? " + book2.isLongBook());
+        System.out.println("book3 is long? " + book3.isLongBook());
+        System.out.println("book4 is long? " + book4.isLongBook());
 
         // H. Static counter
         System.out.println("Total books created: " + Book.getBookCount());
